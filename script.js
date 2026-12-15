@@ -93,7 +93,7 @@ const themeBtn = document.getElementById('themeToggle');
 function setTheme(theme) {
     const isDark = theme === 'dark';
     document.body.classList.toggle('dark', isDark);
-    themeBtn.textContent = isDark ? '☀️ Денна тема' : '🌙 Нічна тема';
+    themeBtn.textContent = isDark ? 'Денна тема' : 'Нічна тема';
 }
 
 function autoTheme() {
