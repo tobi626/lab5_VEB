@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Гром Олексій (ЛР4, варіант 6)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>Гром Олексій</h1>
+    <p>Project Manager, TeamLead, Студент</p>
+    <button id="themeToggle" class="theme-toggle" type="button">🌙 Нічна тема</button>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>Досвід роботи</h2>
+        <div class="item">
+            <strong>Project Manager</strong> — Humanoid and Company
+            <p>Досвід роботи: 3 місяці.</p>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Освіта</h2>
+        <div class="item">
+            <strong>Національний університет "Львівська політехніка"</strong>
+            <p>Спеціальність "Кібербезпека", 2 курс.</p>
+        </div>
+        <h3>Навички</h3>
+        <ul class="skills">
+            <li>Створення ШІ-агентів</li>
+            <li>Верстка сайтів</li>
+            <li>Розробка Python скриптів</li>
+            <li>OSINT</li>
+            <li>Промпт-інжиніринг</li>
+            <li>Високі soft skills</li>
+        </ul>
+    </section>
+
+    <section class="card full">
+        <h2>Відгуки попередніх роботодавців</h2>
+        <div id="reviews" class="reviews">
+            <p class="muted">Завантаження відгуків...</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>Місто: <span>Львів</span></p>
+    <p>Email: <a href="mailto:oleksii.hrom.kb.2025@lpnu.ua">oleksii.hrom.kb.2025@lpnu.ua</a></p>
+    <h3>Дані з localStorage</h3>
+    <ul id="storageInfo" class="storage-info"></ul>
+</footer>
+
+<!-- Модальне вікно з формою зворотного зв'язку (з'являється через 1 хвилину) -->
+<div id="modal" class="modal hidden">
+    <div class="modal-content">
+        <button id="closeModal" class="close-btn" type="button" aria-label="Закрити">&times;</button>
+        <h2>Зворотний зв'язок</h2>
+        <!-- Ендпоінт Formspree -->
+        <form action="https://formspree.io/f/mgaykrrb" method="POST">
+            <label>Ім'я
+                <input type="text" name="name" required>
+            </label>
+            <label>Email
+                <input type="email" name="email" required>
+            </label>
+            <label>Номер телефону
+                <input type="tel" name="phone" placeholder="+380..." required>
+            </label>
+            <label>Повідомлення
+                <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="submit-btn">Надіслати</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
